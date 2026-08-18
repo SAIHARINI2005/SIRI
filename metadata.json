@@ -1,0 +1,6 @@
+{
+  "name": "TechScroll AI",
+  "description": "An intelligent recommendation agent that analyzes student scrolling behavior to infer broader technology and career interests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
